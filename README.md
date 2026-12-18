@@ -20,7 +20,7 @@
 
 ## About me
 
-I’m a Computer Science and Engineering student at **Manipal Institute of Technology (2025–2029)** and a **Deep Learning Point of Contact at The Data Alchemists (TDA)**. I build full-stack applications and explore how machine learning and simulation can support decisions. Recent work includes a job-search platform, a recruiter workspace with persistent memory, and a co-authored study on solar power nowcasting.
+I’m a Computer Science and Engineering student at **Manipal Institute of Technology (2025–2029)**. I build full-stack applications and explore how machine learning and simulation can support decisions. Recent work includes a job-search platform, a recruiter workspace with persistent memory, and a co-authored study on solar power nowcasting.
 
 | Area | What I work on |
 | --- | --- |
@@ -106,26 +106,36 @@ Explores how order-flow imbalance, market depth, and cancellation activity can b
 | Interviews and LLM tools | [Verbalyze](https://github.com/priyansh-codeit/verbalyze) uses browser speech synthesis and transcription with a rubric-based feedback report. [PromptLab](https://github.com/priyansh-codeit/promptlab) is a browser demo for the Claude API. |
 | Simulation and geospatial tools | [SARVAJIT](https://github.com/priyansh-codeit/Sarvajit) visualizes multi-hazard scenarios on a Leaflet map with timeline playback. The [SEVC Race Engineering Platform](https://github.com/priyansh-codeit/SEVC-Race-Engineering-Platform) displays simulated SolarMobil race telemetry. [Rydmate](https://github.com/priyansh-codeit/Rydmate) explores campus ride matching and aerodrome dispatch interfaces. |
 | Web and desktop applications | The [Imagine.bo frontend](https://github.com/priyansh-codeit/valiant-apex-platform) uses React and Tailwind for menus, events, and reservation forms. The [Employee Management System](https://github.com/priyansh-codeit/EMPLOYEE_MANAGEMENT_SYSTEM) uses Java AWT and JDBC for CRUD operations in MySQL. |
-| Data and ML notebooks | [Healthcare Data Analysis](https://github.com/priyansh-codeit/Healthcare-Data-Analysis) covers data cleaning, exploratory analysis, and visualization. [Deep Learning](https://github.com/priyansh-codeit/deeplearning) tracks neural-network learning. [MCMC](https://github.com/priyansh-codeit/mcmc) contains modelling notebooks and a bike dataset. |
+| Data and ML notebooks | [Healthcare Data Analysis](https://github.com/priyansh-codeit/Healthcare-Data-Analysis) covers data cleaning, exploratory analysis, and visualization. [MCMC](https://github.com/priyansh-codeit/mcmc) contains modelling notebooks and a bike dataset. |
 | Programming practice | [LeetCodeUnleashed](https://github.com/priyansh-codeit/LeetCodeUnleashed) is my DSA solutions repository. [100 Days of Python](https://github.com/priyansh-codeit/cwh100days) contains course exercises. |
 | Upstream forks and references | [Daytona](https://github.com/priyansh-codeit/daytona), [Cal.diy](https://github.com/priyansh-codeit/cal.diy), [Microsoft ML for Beginners](https://github.com/priyansh-codeit/ML-For-Beginners), and [Machine Learning Algorithms PDF](https://github.com/priyansh-codeit/Machine-learning-algorithm-PDF). |
 
-## Education, community, and credentials
+## Education and credentials
 
-| Role or credential | Details |
+| Education or credential | Details |
 | --- | --- |
 | Computer Science and Engineering | Manipal Institute of Technology · 2025–2029 |
-| Deep Learning Point of Contact | The Data Alchemists, MIT Manipal |
 | AI Fundamentals | Google · June 2026 |
 | Crash Course on Python | Google · June 2026 |
 
 [Education and credentials on LinkedIn](https://www.linkedin.com/in/priyansh-yadav-8a6a22302/)
 
-## Data structures and algorithms
+## LeetCode activity
 
-I solve most of my LeetCode problems in **Java**. My practice covers arrays, hashing, two pointers, binary search, and dynamic programming. I earned the **50 Days** and **100 Days** LeetCode badges in 2026.
+<p align="center">
+  <a href="https://leetcode.com/u/bretschneiders/">
+    <img src="https://leetcard.jacoblin.cool/bretschneiders?theme=dark&amp;font=Inter&amp;border=0&amp;radius=16&amp;ext=heatmap" width="540" alt="LeetCode problem-solving stats and submission heatmap for bretschneiders" />
+  </a>
+</p>
 
-[LeetCode profile](https://leetcode.com/u/bretschneiders/) · [Solution repository](https://github.com/priyansh-codeit/LeetCodeUnleashed)
+<p align="center">
+  <img src="https://img.shields.io/badge/2026-50%20Days-6F42C1?style=flat-square&amp;logo=leetcode&amp;logoColor=white" alt="2026 LeetCode 50 Days Badge" />
+  <img src="https://img.shields.io/badge/2026-100%20Days-7B2CBF?style=flat-square&amp;logo=leetcode&amp;logoColor=white" alt="2026 LeetCode 100 Days Badge" />
+</p>
+
+I primarily solve problems in **Java**, with a focus on arrays, hashing, two pointers, binary search, and dynamic programming.
+
+[LeetCode profile](https://leetcode.com/u/bretschneiders/) · [DSA solutions on GitHub](https://github.com/priyansh-codeit/LeetCodeUnleashed)
 
 ## GitHub activity
 
