@@ -1,6 +1,8 @@
-<h1 align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0%3A241442%2C100%3A7B2CBF&amp;height=165&amp;section=header&amp;text=Priyansh%20Yadav&amp;fontSize=40&amp;fontColor=FFFFFF" width="100%" alt="Priyansh Yadav" />
-</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-light.svg">
+  <img alt="Priyansh Yadav — ASCII portrait and developer profile" src="assets/profile-dark.svg" width="100%">
+</picture>
 
 <p align="center">
   <strong>Computer Science &amp; Engineering · Manipal Institute of Technology</strong>
