@@ -20,7 +20,7 @@
 
 ## About me
 
-I’m a Computer Science and Engineering student at **Manipal Institute of Technology (2025–2029)**. I build full-stack applications and explore how machine learning and simulation can support decisions. Recent work includes a job-search platform, a recruiter workspace with persistent memory, and a co-authored study on solar power nowcasting.
+I’m a Computer Science and Engineering student at **Manipal Institute of Technology (2025–2029)**. I build full-stack applications and explore how machine learning and simulation can support decisions. My work spans competitive programming platforms, AI-assisted workflows, applied machine learning, operational simulations and photovoltaic power nowcasting.
 
 | Area | What I work on |
 | --- | --- |
@@ -40,75 +40,38 @@ I’m a Computer Science and Engineering student at **Manipal Institute of Techn
 
 ## Featured projects
 
-<details open>
-<summary><strong>hirePLZ</strong> · Job discovery and application workspace</summary>
+### Full-stack engineering & AI systems
 
-An India-first workspace for finding job openings, comparing roles, preparing a CV, and tracking applications and follow-ups.
+| Project | Highlights | Technology |
+| --- | --- | --- |
+| [**DevVice**](https://github.com/priyansh-codeit/DevVice) | Competitive programming platform with coding missions, multiplayer duels, automated judging, contests and player progression. | React, FastAPI, PostgreSQL, WebSockets, QuickJS |
+| [**hirePLZ**](https://github.com/priyansh-codeit/hirePLZ) | Job discovery and application workspace with ATS ingestion, deduplication, search, CV tools and application tracking. | Go, SvelteKit, PostgreSQL, Meilisearch |
+| [**EmergenceAI**](https://github.com/priyansh-codeit/EmergenceAI) | Adapted multi-model AI workspace with streaming chat, model switching, web-source retrieval and conversation history. | Next.js, FastAPI, Groq, Tavily |
+| [**RecruitAIr**](https://github.com/priyansh-codeit/recruitAIr) | Cognee Hackathon team project for structured résumé extraction, explainable candidate matching and persistent recruiter feedback. | React, FastAPI, Gemini, Cognee |
 
-- Ingests listings from public Greenhouse and Lever job boards, deduplicates open postings, and marks listings inactive when a successful refresh no longer returns them.
-- Combines a SvelteKit frontend with a Go API and PostgreSQL. The repository also documents optional Meilisearch ranking, semantic search, and a read-only MCP interface for job lookup.
+### Applied machine learning & simulation
 
-[GitHub repository](https://github.com/priyansh-codeit/hirePLZ) · [Project site](https://hireplz.vercel.app/)
+| Project | Highlights | Technology |
+| --- | --- | --- |
+| [**SketchAhead**](https://github.com/priyansh-codeit/SketchAhead) | Multiplayer sketch recognition game with trained classifiers, stroke replay and interactive algorithm comparison. | JavaScript, Node.js, gradient boosting |
+| [**AegisLOB**](https://github.com/priyansh-codeit/AegisLOB) | Market microstructure analytics prototype combining anomaly detection and calibrated classification for order-book risk signals. | Python, Isolation Forest, XGBoost |
+| [**SkyOps AOCC**](https://github.com/priyansh-codeit/SkyOps-AOCC) | Airport operations simulator with gate compatibility checks, turnaround scheduling, conflict detection and disruption scenarios. | React, TypeScript, Tailwind CSS |
 
-</details>
+## Research
 
-<details open>
-<summary><strong>RecruitAIr</strong> · AI recruiter workspace with persistent memory</summary>
+### [Photovoltaic power nowcasting](https://github.com/priyansh-codeit/researchwork)
 
-A team project from the **Cognee Hackathon** that preserves candidate context across screening, search, and feedback.
+Co-authored evaluation of LightGBM on the public OPERA/UniVer photovoltaic benchmark using ambient sensor measurements and engineered features.
 
-- Uses PyMuPDF to extract PDF text and Gemini to turn résumés into structured candidate records. Recruiters can search in natural language and ask the assistant to explain a match.
-- Uses Cognee to retain shortlist, rejection, and interview feedback. A FastAPI backend serves a React and Vite dashboard for uploads, search, chat, and feedback.
-
-[GitHub repository](https://github.com/priyansh-codeit/recruitAIr)
-
-</details>
-
-<details open>
-<summary><strong>Photovoltaic power nowcasting</strong> · Co-authored research</summary>
-
-Evaluates LightGBM on the public OPERA/UniVer dataset using irradiance, ambient temperature, and module temperature. The repository contains the manuscript, supplementary material, and a reproduction notebook.
-
-| Evaluation | Result |
+| Metric | Held-out result |
 | --- | --- |
-| Random holdout | 4,797 test samples |
-| Mean absolute error | 140.21 W |
-| Root mean squared error | 287.45 W |
+| Test samples | 4,797 |
+| MAE | 140.21 W |
+| RMSE | 287.45 W |
 
-The overlapping time windows make these scores primarily a measure of interpolation between nearby observations. The published Random Forest benchmark used a different validation protocol, so the comparison is descriptive.
+Results use a random holdout with overlapping temporal windows; comparison against the published Random Forest benchmark is descriptive, not protocol-matched.
 
-[Manuscript and reproduction notebook](https://github.com/priyansh-codeit/researchwork)
-
-</details>
-
-<details>
-<summary><strong>SkyOps AOCC</strong> · Airport operations simulation</summary>
-
-A React and TypeScript dashboard for exploring aircraft movements, gate allocation, flight turnarounds, and disruption scenarios. The gate timeline checks aircraft-to-stand compatibility and timing conflicts. The simulator shows how weather and runway closures can propagate delays.
-
-[GitHub repository](https://github.com/priyansh-codeit/SkyOps-AOCC)
-
-</details>
-
-<details>
-<summary><strong>AegisLOB</strong> · Order-book analytics prototype</summary>
-
-Explores how order-flow imbalance, market depth, and cancellation activity can be used to flag unusual conditions in a limit order book. The Python pipeline combines Isolation Forest anomaly scores with a calibrated XGBoost classifier. A browser dashboard visualizes risk scores and market regimes.
-
-[GitHub repository](https://github.com/priyansh-codeit/AegisLOB)
-
-</details>
-
-## Repository index
-
-| Area | Repositories |
-| --- | --- |
-| Interviews and LLM tools | [Verbalyze](https://github.com/priyansh-codeit/verbalyze) uses browser speech synthesis and transcription with a rubric-based feedback report. [PromptLab](https://github.com/priyansh-codeit/promptlab) is a browser demo for the Claude API. |
-| Simulation and geospatial tools | [SARVAJIT](https://github.com/priyansh-codeit/Sarvajit) visualizes multi-hazard scenarios on a Leaflet map with timeline playback. The [SEVC Race Engineering Platform](https://github.com/priyansh-codeit/SEVC-Race-Engineering-Platform) displays simulated SolarMobil race telemetry. [Rydmate](https://github.com/priyansh-codeit/Rydmate) explores campus ride matching and aerodrome dispatch interfaces. |
-| Web and desktop applications | The [Imagine.bo frontend](https://github.com/priyansh-codeit/valiant-apex-platform) uses React and Tailwind for menus, events, and reservation forms. The [Employee Management System](https://github.com/priyansh-codeit/EMPLOYEE_MANAGEMENT_SYSTEM) uses Java AWT and JDBC for CRUD operations in MySQL. |
-| Data and ML notebooks | [Healthcare Data Analysis](https://github.com/priyansh-codeit/Healthcare-Data-Analysis) covers data cleaning, exploratory analysis, and visualization. [MCMC](https://github.com/priyansh-codeit/mcmc) contains modelling notebooks and a bike dataset. |
-| Programming practice | [LeetCodeUnleashed](https://github.com/priyansh-codeit/LeetCodeUnleashed) is my DSA solutions repository. [100 Days of Python](https://github.com/priyansh-codeit/cwh100days) contains course exercises. |
-| Upstream forks and references | [Daytona](https://github.com/priyansh-codeit/daytona), [Cal.diy](https://github.com/priyansh-codeit/cal.diy), [Microsoft ML for Beginners](https://github.com/priyansh-codeit/ML-For-Beginners), and [Machine Learning Algorithms PDF](https://github.com/priyansh-codeit/Machine-learning-algorithm-PDF). |
+[Manuscript, supplementary material and reproduction notebook](https://github.com/priyansh-codeit/researchwork)
 
 ## Education and credentials
 
