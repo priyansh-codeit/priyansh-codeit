@@ -1,8 +1,12 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;height=150&amp;section=header&amp;color=0%3A00F5FF%2C33%3A6554FF%2C66%3ABD5DFF%2C100%3AFF519C" alt="" width="100%" />
+  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" alt="" width="100%" />
 </p>
 
-<h1 align="center">Hi, I’m <a href="https://github.com/priyansh-codeit">Priyansh Yadav</a> 👋</h1>
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/22107794/139580686-887df369-edb8-4bc8-b607-4fbf6d7e4866.gif" alt="" width="100%" />
+</p>
+
+<h1 align="center">Hi, I’m <a href="https://github.com/priyansh-codeit">Priyansh Yadav</a> <img src="https://raw.githubusercontent.com/nixin72/nixin72/master/wave.gif" alt="" width="36" /></h1>
 
 <h3 align="center">Computer Science &amp; Engineering · Manipal Institute of Technology</h3>
 
@@ -13,14 +17,20 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=23&amp;duration=2600&amp;pause=950&amp;color=9064F0&amp;center=true&amp;vCenter=true&amp;width=740&amp;height=50&amp;lines=Full-Stack%20Software%20Development%3BApplied%20Machine%20Learning%3BSimulation%20%26%20Data%20Visualization%3BCompetitive%20Programming%20in%20Java" alt="Full-Stack Software Development · Applied Machine Learning · Simulation &amp; Data Visualization · Competitive Programming in Java" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=23&amp;duration=2600&amp;pause=950&amp;color=9064F0&amp;center=true&amp;vCenter=true&amp;width=740&amp;height=50&amp;lines=Full-Stack%20Software%20Development;Applied%20Machine%20Learning;Simulation%20%26%20Data%20Visualization;Competitive%20Programming%20in%20Java" alt="Full-Stack Software Development · Applied Machine Learning · Simulation &amp; Data Visualization · Competitive Programming in Java" />
+</p>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif" alt="" width="290" />
 </p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&amp;height=4&amp;section=header&amp;color=0%3A00F5FF%2C33%3A6554FF%2C66%3ABD5DFF%2C100%3AFF519C" alt="" width="100%" />
 </p>
 
-## 🙋‍♂️ About Me
+## 🙋‍♂️ About Me <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" alt="" width="35" />
+
+<img align="right" src="https://user-images.githubusercontent.com/74038190/216656977-ef584e23-480a-4d1d-8f1d-4f78f08d31b4.gif" alt="" width="215" />
 
 I’m a Computer Science and Engineering student at **Manipal Institute of Technology (2025–2029)**. I build full-stack applications and explore how machine learning and simulation can support decisions.
 
@@ -38,7 +48,7 @@ I’m a Computer Science and Engineering student at **Manipal Institute of Techn
   <img src="https://capsule-render.vercel.app/api?type=rect&amp;height=4&amp;section=header&amp;color=0%3A00F5FF%2C33%3A6554FF%2C66%3ABD5DFF%2C100%3AFF519C" alt="" width="100%" />
 </p>
 
-## 🧠 Tech Stack
+## 🧠 Tech Stack <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" alt="" width="32" />
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
@@ -63,7 +73,11 @@ I’m a Computer Science and Engineering student at **Manipal Institute of Techn
 **Frontend** · Vite, Tailwind CSS, Leaflet, Web Speech and Web Audio APIs  
 **Backend and deployment** · REST APIs, MySQL, Meilisearch, WebSockets, Git, Vercel
 
-## ⚙️ AI & Data Tools
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif" alt="" width="100%" />
+</p>
+
+## ⚙️ AI & Data Tools <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" alt="" width="36" />
 
 <p align="center">
   <img src="https://img.shields.io/badge/Gemini%20API-3566BC?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=white" alt="Gemini API" />
@@ -90,6 +104,15 @@ I’m a Computer Science and Engineering student at **Manipal Institute of Techn
 
 <p align="center">
   <a href="https://github.com/priyansh-codeit"><img src="https://github-readme-activity-graph.vercel.app/graph?username=priyansh-codeit&amp;theme=tokyo-night&amp;hide_border=true" alt="GitHub contribution activity for priyansh-codeit" width="100%" /></a>
+</p>
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyansh-codeit/priyansh-codeit/output/activity-dark.svg" />
+    <img src="https://raw.githubusercontent.com/priyansh-codeit/priyansh-codeit/output/activity.svg" width="100%" alt="A pixel snake moving through Priyansh Yadav’s GitHub contributions" />
+  </picture>
 </p>
 
 <p align="center">
@@ -162,10 +185,14 @@ The evaluation uses a random holdout with overlapping temporal windows. The comp
   <img src="https://capsule-render.vercel.app/api?type=rect&amp;height=4&amp;section=header&amp;color=0%3A00F5FF%2C33%3A6554FF%2C66%3ABD5DFF%2C100%3AFF519C" alt="" width="100%" />
 </p>
 
+<p align="center">
+  <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" alt="" width="230" />
+</p>
+
 <h2 align="center">Thanks for visiting! 👋</h2>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=2600&amp;pause=950&amp;color=9064F0&amp;center=true&amp;vCenter=true&amp;width=740&amp;height=50&amp;lines=Explore%20my%20GitHub%20projects%3BConnect%20with%20me%20on%20LinkedIn%3BFind%20my%20solutions%20on%20LeetCode" alt="Explore my GitHub projects · Connect with me on LinkedIn · Find my solutions on LeetCode" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=2600&amp;pause=950&amp;color=9064F0&amp;center=true&amp;vCenter=true&amp;width=740&amp;height=50&amp;lines=Explore%20my%20GitHub%20projects;Connect%20with%20me%20on%20LinkedIn;Find%20my%20solutions%20on%20LeetCode" alt="Explore my GitHub projects · Connect with me on LinkedIn · Find my solutions on LeetCode" />
 </p>
 
 <p align="center">
